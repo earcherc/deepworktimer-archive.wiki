@@ -133,30 +133,6 @@ If you prefer to run the entire stack locally using Docker Compose, follow these
 
 This will start all the necessary services including the frontend, backend, and database.
 
-## Pushing Commits and Pushing to the Repository
-
-1. **Committing Changes**:
-   - Stage your changes:
-     ```sh
-     git add .
-     ```
-   - Commit your changes with a meaningful message:
-     ```sh
-     git commit -m "Your commit message"
-     ```
-
-2. **Pushing Changes**:
-   - Push your changes to the repository:
-     ```sh
-     git push origin master
-     ```
-
-   If you encounter issues with SSH keys, make sure your SSH agent is running and has the necessary keys added:
-   ```sh
-   eval $(ssh-agent -s)
-   ssh-add ~/.ssh/your_private_key
-   ```
-
 ## Accessing the Application
 
 Once the setup is complete, you can access the different parts of the application:
