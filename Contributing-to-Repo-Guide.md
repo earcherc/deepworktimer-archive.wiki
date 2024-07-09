@@ -1,6 +1,3 @@
-
-# Contributing to Repo Guide
-
 ## Getting Started with Development
 
 ### Request Access and Set Up SSH Keys
