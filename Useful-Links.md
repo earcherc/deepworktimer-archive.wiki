@@ -1,0 +1,1 @@
+[Amazon Presigned URLs Explanation](https://fourtheorem.com/the-illustrated-guide-to-s3-pre-signed-urls/)
