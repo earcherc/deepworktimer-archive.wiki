@@ -1,6 +1,3 @@
-
-# Development Setup Guide
-
 ## Introduction
 
 Welcome! This guide will help you set up the development environment from scratch so you can start contributing to the project.
