@@ -9,3 +9,5 @@
 [Planning Doc](https://docs.google.com/document/d/1zfZVOmlV_5TOfJoYeOAtwDp23rfpGEp4Doelewh11Kg/edit?usp=sharing)
 
 [Useful Docker Commands](https://github.com/earcherc/deep-work/wiki/Useful-Docker-Commands)
+
+[Mentorship Doc](https://docs.google.com/document/d/1Pt_wcuSLHeUxAbiOEfvuGsnV6ANY2-HkRNUfT2spjl0/edit?usp=sharing)
