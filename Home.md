@@ -1,5 +1,7 @@
 [Planning Doc](https://docs.google.com/document/d/1zfZVOmlV_5TOfJoYeOAtwDp23rfpGEp4Doelewh11Kg/edit?usp=sharing)
 
-[Development Setup Guide](https://github.com/earcherc/deep-work/wiki/Development-Setup-Guide).
+[Development Setup Guide](https://github.com/earcherc/deep-work/wiki/Development-Setup-Guide)
 
-[Useful Docker Commands](https://github.com/earcherc/deep-work/wiki/Useful-Docker-Commands).
+[Development Guide](https://github.com/earcherc/deep-work/wiki/Development-Guide)
+
+[Useful Docker Commands](https://github.com/earcherc/deep-work/wiki/Useful-Docker-Commands)
