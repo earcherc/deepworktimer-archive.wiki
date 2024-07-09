@@ -16,19 +16,17 @@ Ensure you have the following installed on your system:
 - [Git](https://git-scm.com/downloads)
 - [Direnv](https://direnv.net/docs/installation.html)
 - [Visual Studio Code](https://code.visualstudio.com/)
-- [Tmux](https://github.com/tmux/tmux/wiki)
-- [Tmuxinator](https://github.com/tmuxinator/tmuxinator)
 
 ### Using a package manager
 
 If you use macOS, you can install the prerequisites with the following commands:
 ```sh
-brew install docker-compose git direnv tmux tmuxinator
+brew install docker-compose git direnv 
 ```
 
 For Windows, consider using [Chocolatey](https://chocolatey.org/) to install the prerequisites:
 ```sh
-choco install docker-desktop git direnv vscode tmux tmuxinator
+choco install git direnv
 ```
 
 ## Cloning the Repository
