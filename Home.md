@@ -2,7 +2,9 @@
 
 [Development Setup Guide](https://github.com/earcherc/deep-work/wiki/Development-Setup-Guide)
 
-[Backend Development](https://github.com/earcherc/deep-work/wiki/Backend-Development-Guide)
+[Backend Development](https://github.com/earcherc/deep-work/wiki/Backend-Development)
+
+[Frontend Development](https://github.com/earcherc/deep-work/wiki/Frontend-Development)
 
 [Planning Doc](https://docs.google.com/document/d/1zfZVOmlV_5TOfJoYeOAtwDp23rfpGEp4Doelewh11Kg/edit?usp=sharing)
 
