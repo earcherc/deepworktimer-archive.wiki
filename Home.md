@@ -1,3 +1,5 @@
+[Git Contribution Guide](https://github.com/earcherc/deep-work/wiki/Contributing-to-Repo-Guide)
+
 [Development Setup Guide](https://github.com/earcherc/deep-work/wiki/Development-Setup-Guide)
 
 [Development Guide](https://github.com/earcherc/deep-work/wiki/Development-Guide)
